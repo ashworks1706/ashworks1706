@@ -1,5 +1,5 @@
 CS @ Arizona State. <br/>
-Currently @ [Product Studio](https://product.studio/) on human to agent interaction <!--, & <br/>
+Currently @ [Product Studio](https://product.studio/) on agent systems and evals <!--, & <br/>
 researching model behavior @ [ARC Lab](https://arc-asu.github.io/). -->
 
 *[recent projects
